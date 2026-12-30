@@ -1,0 +1,9 @@
+{
+  "name": "long-press-time",
+  "displayName": "Long Press Time",
+  "author": "PizzaMan",
+  "description": "Adds a slider for how long you must hold your finger before a long press counts. Lower = faster line building and shooting on phones and tablets.",
+  "version": "1.0.0",
+  "minGameVersion": "160",
+  "hidden": true
+}
